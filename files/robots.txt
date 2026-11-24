@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.talented-solutions.co.uk/sitemap.xml

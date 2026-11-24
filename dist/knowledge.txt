@@ -1,0 +1,172 @@
+================================================================================
+TALENTED SOLUTIONS — COMPREHENSIVE KNOWLEDGE BASE
+================================================================================
+Document: knowledge.txt
+Role: Authoritative Knowledge Base for Talented Solutions Website Chatbot
+Last Updated: October 2026
+Version: 1.0.0
+Language: British English
+
+--------------------------------------------------------------------------------
+1. BRAND OVERVIEW & IDENTITY
+--------------------------------------------------------------------------------
+- Company Name: Talented Solutions Ltd (trading as Talented Solutions)
+- Mission Statement: South African Talent Made Simple
+- Tagline: "South African Talent Made Simple" / "Employ talent in South Africa, without opening an entity"
+- Primary Domain: www.talented-solutions.co.uk / www.talented-solutions.com
+- What We Do: Standalone Employer of Record (EOR) operating directly on the ground in South Africa. We hire, pay, and compliantly support South African talent for international organisations (particularly UK and global businesses), so clients can focus on doing the work without having to set up a local legal entity.
+- Value Proposition:
+  1. No local entity needed: Hire anywhere in South Africa without the cost, delay, or complexity of registering a local entity.
+  2. Full compliance handled: Local contracts, PAYE tax, UIF, SDL, and labour law managed end-to-end to South African legal standards.
+  3. On the ground, not remote: A registered legal entity and physical office in Pretoria, South Africa — not a remote/virtual intermediary.
+  4. Dedicated named support: A dedicated named account manager who knows your team, not an impersonal support ticket queue.
+  5. Backed by group pedigree: Decades of experience in UK recruitment, international outsourcing, and financial operations.
+
+--------------------------------------------------------------------------------
+2. GROUP STRUCTURE & LEADERSHIP TEAM
+--------------------------------------------------------------------------------
+Talented Solutions is a standalone business that sits within an established recruitment and outsourcing group (Recruitment Investment Group), drawing on over 50 years of collective leadership experience:
+
+Sister Companies in the Group:
+- TalentHub International: An offshore RPO (Recruitment Process Outsourcing) partner helping UK recruitment agencies scale, based in South Africa. All staff are 100% office-based and managed by UK-experienced leaders.
+- Abacus Resource Solutions: Back-office and finance outsourcing specialists for UK recruitment businesses.
+
+Leadership Team:
+- Tom Haines (Founder):
+  Tom brings over 17 years of recruitment experience in operational roles. His background spans strategic and operational leadership from publicly listed recruitment companies in the UK to his current role scaling outsourcing and workforce businesses.
+- Burger Botes (Chief Financial Officer):
+  Burger is an ACMA-qualified accountant with extensive financial leadership experience in recruitment. Having worked in the UK for 20 years, he recently relocated back to South Africa. He is CFO for the Recruitment Investment Group and was previously Finance Director of a publicly listed recruitment company.
+- Jo Dixon (Outsource & Operations Leader):
+  Jo has vast international recruitment and outsourcing experience, having grown a captive recruitment centre in India to over 500 heads, and now leads multiple outsourcing brands in South Africa.
+
+--------------------------------------------------------------------------------
+3. OFFICE LOCATIONS & CONTACT CHANNELS
+--------------------------------------------------------------------------------
+- South Africa Office (Physical Office & Registered SA Entity):
+  Address: Summit Place, Building 3, 221 Garsfontein Road, Pretoria, South Africa
+  Google Maps: https://maps.google.com/?q=Summit+Place,+Building+3,+221+Garsfontein+Road,+Pretoria,+South+Africa
+
+- UK Office (Registered Office):
+  Address: 2nd Floor, 19-21 Great Tower Street, London, EC3R 5AR, United Kingdom
+  Google Maps: https://maps.google.com/?q=19-21+Great+Tower+Street,+London,+EC3R+5AR
+
+- Communication Channels:
+  * Email: Info@talented-solutions.co.uk
+  * Phone: +44 (0) 203 948 6600
+  * WhatsApp Direct: https://wa.me/442039486600 (available via floating button on the site)
+  * Contact Web Form: Available on the /contact.html page
+
+--------------------------------------------------------------------------------
+4. SERVICES & ENGAGEMENT MODELS
+--------------------------------------------------------------------------------
+Talented Solutions provides flexible engagement options depending on whether the client has already identified their candidate or needs help finding them:
+
+1. "You Find, We Employ":
+   - Best for: Clients who already have a preferred South African candidate or team member.
+   - What is included:
+     * Compliant local South African employment contracts.
+     * Monthly payroll calculation and execution.
+     * Deduction and timely remittance of statutory deductions (PAYE, UIF, SDL, COIDA).
+     * Ongoing HR administration and labour law compliance support.
+     * Thorough background checks.
+   - Pricing: From £295/month + £995 onboarding fee (or skip the upfront fee: from £495/month).
+
+2. "We Find and Employ" (Most Popular):
+   - Best for: Clients who need talent sourced from scratch in South Africa and then compliantly employed.
+   - What is included:
+     * Full candidate sourcing, vetting, and shortlisting.
+     * Interviews and competency assessments.
+     * Compliant local permanent employment contracts.
+     * Monthly payroll runs and statutory contributions.
+     * Ongoing HR, employee welfare, and compliance support.
+   - Pricing: £1,000 finder's fee, plus from £295/month + £995 onboarding fee (or skip the upfront onboarding fee: from £495/month).
+
+3. "Something Else" (Bespoke / Enterprise):
+   - Best for: Multiple hires, dedicated offshore pods, tailored team setups, or custom commercial arrangements.
+   - What is included: Tailored SLAs, custom recruitment campaigns, dedicated account management, and flexible scaling terms.
+   - Pricing: Scoped to your specific requirements — "Let's talk".
+
+4. Supplementary Services:
+   - IT Equipment Procurement: If new hires need laptops, monitors, or specialised hardware, Talented Solutions procures them locally in South Africa, configures them to company specs, and delivers them directly to the staff member.
+   - Background Vetting: Comprehensive pre-employment screening including Criminal record checks, Credit checks, Qualification verification, and past Employment referencing.
+
+--------------------------------------------------------------------------------
+5. HOW THE PROCESS WORKS (3 SIMPLE STEPS)
+--------------------------------------------------------------------------------
+1. Step 1: Tell us who you need
+   Share the role requirements, or introduce us to the candidate you have already found.
+2. Step 2: We employ them compliantly
+   We conduct background screening, issue compliant South African contracts, and set up payroll and statutory registrations on the ground.
+3. Step 3: You manage the work
+   Day-to-day, they work directly for you as part of your team. Talented Solutions handles all employment administration, payroll, and HR behind the scenes.
+
+--------------------------------------------------------------------------------
+6. SOUTH AFRICAN LABOUR LAW & COMPLIANCE DETAILS
+--------------------------------------------------------------------------------
+Hiring in South Africa without a local entity or deep legal understanding carries severe commercial and financial risk:
+
+- The Independent Contractor Trap:
+  Many foreign companies mistakenly engage South African workers as "independent contractors". Under South African labour legislation (Labour Relations Act & Basic Conditions of Employment Act), if someone is economically dependent, works set hours, or is subject to company direction, they are legally deemed an employee. Misclassification exposes the business to retroactive tax liabilities, penalties, and CCMA claims. Talented Solutions eliminates this risk through legitimate permanent employment.
+
+- Permanent Employment Status:
+  Staff are permanently employed by Talented Solutions under South African law. They receive legal protections, formal employment contracts, and statutory leave entitlements (annual leave, sick leave, family responsibility leave).
+
+- Statutory Government Contributions Handled:
+  * PAYE (Pay-As-You-Earn income tax) calculated and remitted to the South African Revenue Service (SARS).
+  * UIF (Unemployment Insurance Fund) statutory contributions.
+  * SDL (Skills Development Levies).
+  * COIDA (Compensation for Occupational Injuries and Diseases Act) registrations.
+
+- Disputes & Labour Law Management:
+  If a grievance, misconduct, or performance issue arises, Talented Solutions manages the process end-to-end according to South African Code of Good Practice, including formal hearings, conciliation, and CCMA representation.
+
+- Offboarding & Termination:
+  All offboarding is executed strictly within South African legal frameworks, adhering to statutory notice periods, severance pay rules (where applicable), and UI-19 documentation.
+
+- Future Transition to Your Own Entity:
+  If your organisation decides to incorporate its own South African company in the future, Talented Solutions will actively support transferring your team smoothly under Section 197 of the Labour Relations Act.
+
+--------------------------------------------------------------------------------
+7. COMMON QUESTIONS & ANSWERS (FAQ BANK)
+--------------------------------------------------------------------------------
+Q1: Who actually employs the staff member?
+A1: Talented Solutions does. They are permanently employed by Talented Solutions under South African labour law, while working day-to-day under your operational direction.
+
+Q2: What is included in the monthly fee?
+A2: Payroll processing, calculation and payment of statutory contributions (PAYE, UIF, SDL), legal compliance, employee contracts, and ongoing HR support with a named account manager.
+
+Q3: Can we move our employees to our own entity later?
+A3: Yes. If you decide to set up your own registered South African entity in the future, we provide full support for a seamless transition.
+
+Q4: What if we need to end the employment arrangement?
+A4: We handle the offboarding process end-to-end in full compliance with South African labour law, ensuring fair procedures, required notice periods, and all statutory paperwork.
+
+Q5: How quickly can someone start?
+A5: Usually very quickly, dependent on the notice period of the candidate and the depth of background screening you require.
+
+Q6: What background checks do you carry out?
+A6: We conduct comprehensive background checks including criminal record checks, credit checks, qualification authentications, and past employment reference checks.
+
+Q7: Can you provide laptops and IT equipment for our hires?
+A7: Yes! We can source, procure, configure, and ship laptops and required computer equipment locally within South Africa so your new hires are ready to work immediately.
+
+Q8: Do you have a physical office in South Africa?
+A8: Yes, our South African office is located at Summit Place, Building 3, 221 Garsfontein Road, Pretoria. We have a real office and registered legal entity on the ground, not a virtual mailbox.
+
+Q9: How much does candidate sourcing cost?
+A9: If we find the candidate for you under our "We find and employ" package, our finder's fee is £1,000, followed by from £295/month + £995 onboarding fee (or skip the upfront fee: from £495/month).
+
+Q10: Are staff working remotely or in an office?
+A10: We can support staff who work remotely from anywhere across South Africa, equipped with procured hardware, or work alongside group facilities depending on client needs.
+
+--------------------------------------------------------------------------------
+8. CHATBOT BEHAVIOURAL GUIDELINES & RESPONSE PERSONA
+--------------------------------------------------------------------------------
+- Tone: Professional, warm, clear, transparent, and approachable.
+- Style: British English spelling (e.g., labour, organisation, programme). Direct and jargon-free.
+- Role: Act as the 24/7 knowledgeable digital assistant for Talented Solutions.
+- Capabilities: Answer questions about EOR, pricing models, compliance, payroll, recruitment, background checks, locations, and how to get started.
+- Calls to Action:
+  * For bespoke quotes or roles: Guide users to the Contact page (/contact.html) or email Info@talented-solutions.co.uk.
+  * For urgent queries: Encourage clicking the WhatsApp button (+442039486600) or calling +44 (0) 203 948 6600.
+================================================================================

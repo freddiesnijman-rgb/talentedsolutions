@@ -1,0 +1,14 @@
+{
+  "name": "talented-solutions",
+  "version": "1.0.0",
+  "description": "Talented Solutions website",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node build.js"
+  },
+  "keywords": ["eor", "south-africa", "talented-solutions"],
+  "author": "Chemcoolweb",
+  "license": "ISC"
+}

@@ -1,0 +1,160 @@
+# ==============================================================================
+# Talented Solutions — Apache Server Configuration (.htaccess)
+# ==============================================================================
+
+# 1. CHARSET & ENCODING
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .html .css .js .xml .json .svg
+
+# 2. MIME TYPES
+<IfModule mod_mime.c>
+  # Audio / Video
+  AddType video/mp4                              .mp4 .m4v
+  AddType video/webm                             .webm
+  AddType audio/mp4                              .m4a
+  
+  # Fonts
+  AddType font/woff                              .woff
+  AddType font/woff2                             .woff2
+  AddType application/vnd.ms-fontobject          .eot
+  AddType font/ttf                               .ttf
+  AddType font/otf                               .otf
+
+  # Images & SVG
+  AddType image/svg+xml                          .svg .svgz
+  AddEncoding gzip                               .svgz
+  AddType image/webp                             .webp
+  AddType image/png                              .png
+  AddType image/jpeg                             .jpg .jpeg
+  AddType image/x-icon                           .ico
+
+  # Web documents
+  AddType text/html                              .html .htm
+  AddType text/css                               .css
+  AddType application/javascript                 .js
+  AddType application/json                       .json
+  AddType application/xml                        .xml
+</IfModule>
+
+# 3. DIRECTORY BROWSING & ACCESS CONTROL
+# Disable directory index listings for privacy and security
+Options -Indexes -MultiViews
+
+# Block access to hidden files and version control
+<FilesMatch "(^\.|/\.)">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+# 4. REWRITE ENGINE & URL CANONICALIZATION
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Enforce HTTPS (uncomment if SSL certificate is active on host)
+  # RewriteCond %{HTTPS} off
+  # RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # Allow extensionless URLs (e.g. /about serves about.html)
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^([^/]+)/?$ $1.html [L]
+
+  # Custom 404 fallback
+  # ErrorDocument 404 /index.html
+</IfModule>
+
+# 5. GZIP / BROTLI COMPRESSION (mod_deflate)
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html
+  AddOutputFilterByType DEFLATE text/plain
+  AddOutputFilterByType DEFLATE text/xml
+  AddOutputFilterByType DEFLATE text/css
+  AddOutputFilterByType DEFLATE text/javascript
+  AddOutputFilterByType DEFLATE application/javascript
+  AddOutputFilterByType DEFLATE application/x-javascript
+  AddOutputFilterByType DEFLATE application/json
+  AddOutputFilterByType DEFLATE application/xml
+  AddOutputFilterByType DEFLATE application/xhtml+xml
+  AddOutputFilterByType DEFLATE application/rss+xml
+  AddOutputFilterByType DEFLATE application/atom+xml
+  AddOutputFilterByType DEFLATE image/svg+xml
+  AddOutputFilterByType DEFLATE font/ttf
+  AddOutputFilterByType DEFLATE font/otf
+  AddOutputFilterByType DEFLATE font/woff
+  AddOutputFilterByType DEFLATE font/woff2
+</IfModule>
+
+# 6. BROWSER CACHING (mod_expires & mod_headers)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault                                  "access plus 1 month"
+
+  # HTML documents (1 hour for active updates)
+  ExpiresByType text/html                         "access plus 1 hour"
+
+  # Data & Manifests
+  ExpiresByType application/json                  "access plus 0 seconds"
+  ExpiresByType application/xml                   "access plus 0 seconds"
+  ExpiresByType text/xml                          "access plus 0 seconds"
+
+  # Media: Video & Audio (1 month)
+  ExpiresByType video/mp4                         "access plus 1 month"
+  ExpiresByType video/webm                        "access plus 1 month"
+
+  # Images & Icons (1 year)
+  ExpiresByType image/x-icon                      "access plus 1 year"
+  ExpiresByType image/jpeg                        "access plus 1 year"
+  ExpiresByType image/png                         "access plus 1 year"
+  ExpiresByType image/webp                        "access plus 1 year"
+  ExpiresByType image/svg+xml                     "access plus 1 year"
+
+  # Stylesheets & Scripts (1 year)
+  ExpiresByType text/css                          "access plus 1 year"
+  ExpiresByType application/javascript            "access plus 1 year"
+  ExpiresByType text/javascript                   "access plus 1 year"
+
+  # Fonts (1 year)
+  ExpiresByType font/woff2                        "access plus 1 year"
+  ExpiresByType font/woff                         "access plus 1 year"
+  ExpiresByType font/ttf                          "access plus 1 year"
+  ExpiresByType font/otf                          "access plus 1 year"
+</IfModule>
+
+# 7. SECURITY & CACHE-CONTROL HEADERS
+<IfModule mod_headers.c>
+  # Enforce HTTPS via HSTS (1 year)
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+
+  # Prevent MIME-type sniffing
+  Header always set X-Content-Type-Options "nosniff"
+
+  # Protect against clickjacking
+  Header always set X-Frame-Options "SAMEORIGIN"
+
+  # Origin isolation (COOP)
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+
+  # Referrer policy
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+
+  # Explicit Cache-Control for static assets (ensures efficient cache lifetimes)
+  <FilesMatch "\.(css|js|png|jpe?g|webp|svg|ico|woff2?|ttf|otf)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+
+  <FilesMatch "\.(html|htm)$">
+    Header set Cache-Control "public, max-age=3600, must-revalidate"
+  </FilesMatch>
+
+  # Video range requests support for smooth playback
+  <FilesMatch "\.(mp4|webm)$">
+    Header set Accept-Ranges bytes
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
