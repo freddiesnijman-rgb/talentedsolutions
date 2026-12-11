@@ -170,7 +170,7 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     const syncAria = (el, announce = false) => {
-      if (!el || !el.matches || !el.matches('input:not([name="_gotcha"]), select, textarea')) return;
+      if (!el || !el.matches || !el.matches('input:not([type="hidden"]):not([name="company_url"]):not([name="website"]):not([name="_gotcha"]), select, textarea')) return;
       let isInvalid = false;
       if (supportsUserInvalid) {
         isInvalid = el.matches(':user-invalid');
@@ -202,7 +202,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     };
 
-    contactForm.querySelectorAll('input:not([name="_gotcha"]), select, textarea').forEach(el => syncAria(el));
+    contactForm.querySelectorAll('input:not([type="hidden"]):not([name="company_url"]):not([name="website"]):not([name="_gotcha"]), select, textarea').forEach(el => syncAria(el));
 
     contactForm.addEventListener('blur', (e) => {
       if (!supportsUserInvalid) {
@@ -248,9 +248,50 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   if (contactForm) {
+    const MIN_SUBMIT_MS = 2500;
+    const formRenderTime = Date.now();
+    const formRenderedAtInput = document.getElementById('formRenderedAt');
+    const formTokenInput = document.getElementById('formToken');
+
+    if (formRenderedAtInput) {
+      formRenderedAtInput.value = String(formRenderTime);
+    }
+
+    // Fetch server-signed form render token for tamper-proof server-side timing check
+    const formAction = contactForm.getAttribute('action') || 'contact.php';
+    const initUrl = formAction + (formAction.includes('?') ? '&' : '?') + 'init=1';
+    fetch(initUrl, {
+      method: 'GET',
+      cache: 'no-store',
+      headers: {
+        'X-Requested-With': 'XMLHttpRequest',
+        'Accept': 'application/json'
+      }
+    })
+      .then(res => (res.ok ? res.json() : null))
+      .then(data => {
+        if (data && data.token && formTokenInput) {
+          formTokenInput.value = data.token;
+        }
+      })
+      .catch(() => {
+        // Non-fatal in static local previews without PHP
+      });
+
     contactForm.addEventListener('submit', function(e) {
       e.preventDefault();
-      
+
+      const elapsedMs = Date.now() - formRenderTime;
+      if (elapsedMs < MIN_SUBMIT_MS) {
+        if (formError) {
+          if (formErrorText) {
+            formErrorText.textContent = 'Please take a moment to complete the form before submitting.';
+          }
+          formError.style.display = 'block';
+        }
+        return;
+      }
+
       if (formError) formError.style.display = 'none';
       if (submitBtn) {
         submitBtn.disabled = true;
@@ -259,6 +300,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const formData = new FormData(contactForm);
       formData.append('ajax', 'true');
+      formData.append('_elapsed_ms', String(elapsedMs));
 
       fetch(contactForm.action || 'contact.php', {
         method: 'POST',

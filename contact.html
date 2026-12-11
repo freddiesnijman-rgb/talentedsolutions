@@ -77,7 +77,12 @@
     <div>
       <div class="contact-form-box">
         <form id="contactForm" action="contact.php" method="POST">
-          <input type="text" name="_gotcha" style="display:none !important;" tabindex="-1" autocomplete="off">
+          <div class="hp-field" aria-hidden="true">
+            <label for="companyUrl">Company website</label>
+            <input type="text" id="companyUrl" name="company_url" tabindex="-1" autocomplete="off">
+          </div>
+          <input type="hidden" id="formToken" name="_form_token" value="">
+          <input type="hidden" id="formRenderedAt" name="_rendered_at" value="">
           <div class="form-group">
             <label for="fullName">Full name</label>
             <input type="text" id="fullName" name="name" class="form-control" placeholder="Jane Smith" autocomplete="name" data-error="fullNameError" required>
